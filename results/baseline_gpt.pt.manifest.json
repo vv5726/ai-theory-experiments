@@ -1,0 +1,10 @@
+{
+  "sha256": "3d434d54a721900224a501313cad658a3508dde9f188874f0a88d2880c2c23e1",
+  "size": 3544225,
+  "parts": [
+    "baseline_gpt.pt.part00",
+    "baseline_gpt.pt.part01",
+    "baseline_gpt.pt.part02",
+    "baseline_gpt.pt.part03"
+  ]
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "condition": "clean",
+    "n_train": 100,
+    "acc_mean": 0.6636666666666667,
+    "acc_std": 0.02526781000051692,
+    "accs": [
+      0.6304,
+      0.6916,
+      0.669
+    ],
+    "tokens_seen": 209664
+  },
+  {
+    "condition": "clean",
+    "n_train": 200,
+    "acc_mean": 0.8846666666666666,
+    "acc_std": 0.030915943387766053,
+    "accs": [
+      0.9084,
+      0.9046,
+      0.841
+    ],
+    "tokens_seen": 419776
+  },
+  {
+    "condition": "clean",
+    "n_train": 400,
+    "acc_mean": 0.9891333333333333,
+    "acc_std": 0.00799388655299925,
+    "accs": [
+      0.9864,
+      0.981,
+      1.0
+    ],
+    "tokens_seen": 840000
+  },
+  {
+    "condition": "clean",
+    "n_train": 800,
+    "acc_mean": 1.0,
+    "acc_std": 0.0,
+    "accs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tokens_seen": 1680000
+  },
+  {
+    "condition": "clean",
+    "n_train": 1600,
+    "acc_mean": 1.0,
+    "acc_std": 0.0,
+    "accs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tokens_seen": 3360000
+  },
+  {
+    "condition": "clean",
+    "n_train": 3200,
+    "acc_mean": 1.0,
+    "acc_std": 0.0,
+    "accs": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tokens_seen": 6720000
+  },
+  {
+    "condition": "noisy",
+    "n_train": 100,
+    "acc_mean": 0.22620000000000004,
+    "acc_std": 0.005413563213509815,
+    "accs": [
+      0.2216,
+      0.2338,
+      0.2232
+    ],
+    "tokens_seen": 389376
+  },
+  {
+    "condition": "noisy",
+    "n_train": 200,
+    "acc_mean": 0.28319999999999995,
+    "acc_std": 0.05008472821130209,
+    "accs": [
+      0.246,
+      0.354,
+      0.2496
+    ],
+    "tokens_seen": 779584
+  },
+  {
+    "condition": "noisy",
+    "n_train": 400,
+    "acc_mean": 0.5539999999999999,
+    "acc_std": 0.08775708898241023,
+    "accs": [
+      0.5986,
+      0.632,
+      0.4314
+    ],
+    "tokens_seen": 1560000
+  },
+  {
+    "condition": "noisy",
+    "n_train": 800,
+    "acc_mean": 0.9809999999999999,
+    "acc_std": 0.01397235365522455,
+    "accs": [
+      0.9952,
+      0.962,
+      0.9858
+    ],
+    "tokens_seen": 3120000
+  },
+  {
+    "condition": "noisy",
+    "n_train": 1600,
+    "acc_mean": 0.9951333333333334,
+    "acc_std": 0.0024944382578492965,
+    "accs": [
+      0.9918,
+      0.9978,
+      0.9958
+    ],
+    "tokens_seen": 6240000
+  },
+  {
+    "condition": "noisy",
+    "n_train": 3200,
+    "acc_mean": 0.9986,
+    "acc_std": 0.0012754084313139258,
+    "accs": [
+      0.9994,
+      0.9968,
+      0.9996
+    ],
+    "tokens_seen": 12480000
+  }
+]

@@ -1,0 +1,488 @@
+[
+  {
+    "model": "mlp",
+    "n_train": 50,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 234,
+    "acc": 0.2133999913930893,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 50,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 234,
+    "acc": 0.20419999957084656,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 50,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 234,
+    "acc": 0.22039999067783356,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 100,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 468,
+    "acc": 0.22619999945163727,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 100,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 468,
+    "acc": 0.22659999132156372,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 100,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 468,
+    "acc": 0.22999998927116394,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 200,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 937,
+    "acc": 0.29760000109672546,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 200,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 937,
+    "acc": 0.2789999842643738,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 200,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 937,
+    "acc": 0.2719999849796295,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 400,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 1875,
+    "acc": 0.42179998755455017,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 400,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 1875,
+    "acc": 0.3407999873161316,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 400,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 1875,
+    "acc": 0.3499999940395355,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 800,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 3750,
+    "acc": 0.5375999808311462,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 800,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 3750,
+    "acc": 0.47939997911453247,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 800,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 3750,
+    "acc": 0.5004000067710876,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 1600,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 7500,
+    "acc": 0.9455999732017517,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 1600,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 7500,
+    "acc": 0.9497999548912048,
+    "params": 19845
+  },
+  {
+    "model": "mlp",
+    "n_train": 1600,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 7500,
+    "acc": 0.936199963092804,
+    "params": 19845
+  },
+  {
+    "model": "deepset",
+    "n_train": 50,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 234,
+    "acc": 0.38040000200271606,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 50,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 234,
+    "acc": 0.3393999934196472,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 50,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 234,
+    "acc": 0.38359999656677246,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 100,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 468,
+    "acc": 0.5715999603271484,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 100,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 468,
+    "acc": 0.6395999789237976,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 100,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 468,
+    "acc": 0.47200000286102295,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 200,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 937,
+    "acc": 0.8163999915122986,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 200,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 937,
+    "acc": 0.8429999947547913,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 200,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 937,
+    "acc": 0.8033999800682068,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 400,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 1875,
+    "acc": 0.9648000001907349,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 400,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 1875,
+    "acc": 0.9763999581336975,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 400,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 1875,
+    "acc": 0.9587999582290649,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 800,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 3750,
+    "acc": 0.991599977016449,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 800,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 3750,
+    "acc": 1.0,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 800,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 3750,
+    "acc": 0.9975999593734741,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 1600,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 7500,
+    "acc": 0.9983999729156494,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 1600,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 7500,
+    "acc": 1.0,
+    "params": 2597
+  },
+  {
+    "model": "deepset",
+    "n_train": 1600,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 7500,
+    "acc": 0.9975999593734741,
+    "params": 2597
+  },
+  {
+    "model": "transformer",
+    "n_train": 50,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 234,
+    "acc": 0.2148,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 50,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 234,
+    "acc": 0.2116,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 50,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 234,
+    "acc": 0.2322,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 100,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 468,
+    "acc": 0.2698,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 100,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 468,
+    "acc": 0.2748,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 100,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 468,
+    "acc": 0.2596,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 200,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 937,
+    "acc": 0.3578,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 200,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 937,
+    "acc": 0.338,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 200,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 937,
+    "acc": 0.333,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 400,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 1875,
+    "acc": 0.5288,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 400,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 1875,
+    "acc": 0.5286,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 400,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 1875,
+    "acc": 0.4976,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 800,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 3750,
+    "acc": 0.7592,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 800,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 3750,
+    "acc": 0.5828,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 800,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 3750,
+    "acc": 0.702,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 1600,
+    "seed": 0,
+    "epochs": 300,
+    "steps": 7500,
+    "acc": 0.5564,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 1600,
+    "seed": 1,
+    "epochs": 300,
+    "steps": 7500,
+    "acc": 0.9526,
+    "params": 598656
+  },
+  {
+    "model": "transformer",
+    "n_train": 1600,
+    "seed": 2,
+    "epochs": 300,
+    "steps": 7500,
+    "acc": 0.9926,
+    "params": 598656
+  }
+]
